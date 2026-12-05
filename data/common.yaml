@@ -2,6 +2,9 @@ lookup_options:
   loki::client::logpaths:
     merge:
       strategy: hash
+  wireguard::networks:
+    merge:
+      strategy: deep
 openssh::users:
   root:
     - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIN+VsnpebcrvY5V14VCJ95vUGNa42Kva24FHQoRQw8DL hafte

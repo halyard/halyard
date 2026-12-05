@@ -57,7 +57,7 @@ hmod 'unpoller', '0.0.50'
 hmod 'updates', '0.0.46'
 hmod 'ups', '0.0.42'
 hmod 'wh31e', '0.0.51'
-hmod 'wireguard', '0.0.63'
+hmod 'wireguard', '0.0.64'
 hmod 'zwave', '0.0.44'
 
 pmod 'apt', '9.1.0'
