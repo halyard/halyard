@@ -1,7 +1,7 @@
 source 'https://rubygems.org'
 
 gem 'openvox', '~> 9.5.0'
-gem 'r10k', '~> 5.0.2'
+gem 'r10k', '~> 5.0.3'
 gem 'sys-filesystem', '~> 1.5.5'
 gem 'json', '~> 3.2.0'
 gem 'syslog', '~> 0.4.0'
