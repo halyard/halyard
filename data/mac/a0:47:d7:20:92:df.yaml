@@ -23,7 +23,6 @@ wh31e::sensor_names:
   165: raw3
   169: raw4
   194: beer
-  208: bedroom
 network::ignore:
   - ^lo$
   - ^docker\d+$
