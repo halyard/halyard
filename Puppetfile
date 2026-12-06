@@ -15,7 +15,7 @@ def pmod(name, version)
   hmod(name, version, org: 'puppetlabs')
 end
 
-hmod 'acme', '0.0.66'
+hmod 'acme', '0.0.67'
 hmod 'backup', '0.0.64'
 hmod 'bulldozer', '0.0.16'
 hmod 'configvault', '0.0.71'
