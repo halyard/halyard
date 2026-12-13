@@ -28,7 +28,9 @@ vm_baseline: &vm_baseline
 kvm::guests:
   hub: *vm_baseline
   unpoller: *vm_baseline
-  grafana: *vm_baseline
+  grafana:
+    <<: *vm_baseline
+    ram: 4096
   metrics:
     <<: *vm_baseline
     disks:
@@ -42,7 +44,7 @@ kvm::guests:
   garmin: *vm_baseline
   fleet:
     <<: *vm_baseline
-    ram: 8192
+    ram: 4096
     disks:
       root:
         size: 200G
