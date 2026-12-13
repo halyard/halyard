@@ -7,7 +7,7 @@ grafana::admin_user: admin
 grafana::root_domain: grafana.a-rwx.org
 grafana::root_url: https://grafana.a-rwx.org/
 grafana::extra_config:
-#  - -e GF_FEATURE_TOGGLES_ENABLE=datasourceLegacyIdApi,externalServiceAccounts
+  - -e GF_FEATURE_TOGGLES_ENABLE=datasourceLegacyIdApi,externalServiceAccounts
   - -e GF_PLUGINS_DISABLE_PLUGINS=grafana-azure-monitor-datasource,grafana-pyroscope-datasource,jaeger,mssql,mysql,opentsdb,stackdriver,tempo,aws-datasource-provisioner-app,elasticsearch,grafana-oncall-app,grafana-postgresql-datasource,yesoreyeram-infinity-datasource,zipkin
 grafana::allowed_organizations:
   - halyard
