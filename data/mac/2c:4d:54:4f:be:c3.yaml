@@ -22,7 +22,7 @@ vm_baseline: &vm_baseline
     root:
       size: 100G
       vg: vg2
-  ram: 2048
+  ram: 2
   cores: 2
   bridge: br0
 kvm::guests:
@@ -30,7 +30,7 @@ kvm::guests:
   unpoller: *vm_baseline
   grafana:
     <<: *vm_baseline
-    ram: 4096
+    ram: 4
   metrics:
     <<: *vm_baseline
     disks:
@@ -44,7 +44,7 @@ kvm::guests:
   garmin: *vm_baseline
   fleet:
     <<: *vm_baseline
-    ram: 4096
+    ram: 4
     disks:
       root:
         size: 200G
