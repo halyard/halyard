@@ -1,5 +1,6 @@
 hostname::hostname: hub
 hostname::domain: servers.home.a-rwx.org
+nginx::tls_mode: nonpqc
 nginx::sites:
   hass.a-rwx.org:
     proxy_target: https://hass.servers.home.a-rwx.org
