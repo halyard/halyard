@@ -3,10 +3,10 @@ source 'https://rubygems.org'
 gem 'openvox', '~> 9.5.0'
 gem 'r10k', '~> 5.0.3'
 gem 'sys-filesystem', '~> 1.5.5'
-gem 'json', '~> 3.2.0'
+gem 'json', '~> 3.3.0'
 gem 'syslog', '~> 0.4.0'
 gem 'ostruct', '~> 0.6.3'
-gem 'erb', '~> 6.0.2'
+gem 'erb', '~> 6.1.0'
 gem 'benchmark', '~> 0.5.0'
 
 group :development do
