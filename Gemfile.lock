@@ -11,7 +11,7 @@ GEM
     concurrent-ruby (1.3.8)
     cri (2.15.12)
     deep_merge (1.2.2)
-    erb (6.0.7)
+    erb (6.1.0)
     erubi (1.13.1)
     faraday (2.15.1)
       faraday-net_http (>= 2.0, < 3.6)
@@ -222,7 +222,7 @@ PLATFORMS
 
 DEPENDENCIES
   benchmark (~> 0.5.0)
-  erb (~> 6.0.2)
+  erb (~> 6.1.0)
   json (~> 3.2.0)
   openvox (~> 9.5.0)
   ostruct (~> 0.6.3)
@@ -242,7 +242,7 @@ CHECKSUMS
   concurrent-ruby (1.3.8) sha256=b2f1be836e968ccc78ccfce277ea79c72a88633f22306782c16ff23fb415d1e1
   cri (2.15.12) sha256=8abfe924ef53e772a8e4ee907e791d3bfcfca78bc62a5859e3b9899ba29956e5
   deep_merge (1.2.2) sha256=83ced3a3d7f95f67de958d2ce41b1874e83c8d94fe2ddbff50c8b4b82323563a
-  erb (6.0.7) sha256=c5ca6dc25b0ef974a44dc8f59fe847577122483b1968a38dec305c60bf91ee92
+  erb (6.1.0) sha256=23b3069b7da84f36519eb4a18f40bb8e79b98efa9afacdaaf19e39eff350037b
   erubi (1.13.1) sha256=a082103b0885dbc5ecf1172fede897f9ebdb745a4b97a5e8dc63953db1ee4ad9
   faraday (2.15.1) sha256=8708154deda739c5e86cc42b74960e23e8491fce0eba9e11639a6a34b1ac288f
   faraday-follow_redirects (0.5.0) sha256=5cde93c894b30943a5d2b93c2fe9284216a6b756f7af406a1e55f211d97d10ad

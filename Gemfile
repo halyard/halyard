@@ -6,7 +6,7 @@ gem 'sys-filesystem', '~> 1.5.5'
 gem 'json', '~> 3.2.0'
 gem 'syslog', '~> 0.4.0'
 gem 'ostruct', '~> 0.6.3'
-gem 'erb', '~> 6.0.2'
+gem 'erb', '~> 6.1.0'
 gem 'benchmark', '~> 0.5.0'
 
 group :development do
