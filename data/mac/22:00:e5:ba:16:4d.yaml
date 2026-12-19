@@ -4,6 +4,8 @@ prometheus::address: fleetproxy.wg0.a-rwx.org
 nginx::sites:
   fleet.akerl.org:
     proxy_target: https://fleet.servers.home.a-rwx.org
+    proxy_params:
+      proxy_ssl_conf_command: Groups X25519MLKEM768:secp384r1
 wireguard::networks:
   wg0:
     puppet-hub:
