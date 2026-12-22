@@ -67,6 +67,7 @@ prometheus::server::targets:
   - targets:
     - syl.wg0.a-rwx.org:9100
     - maya.wg0.a-rwx.org:9100
+    - wyndle.wg0.a-rwx.org:9100
 - job_name: policybot
   metrics_path: /api/metrics
   scheme: https
@@ -83,7 +84,7 @@ wireguard::networks:
   wg0:
     puppet-dmz:
       address: 10.255.255.1
-      allowedips: 10.255.255.1/32,10.255.255.200/32,10.255.255.201/32,10.255.255.202/32
+      allowedips: 10.255.255.1/32,10.255.255.200/32,10.255.255.201/32,10.255.255.202/32,10.255.255.203/32
       endpoint: 172.234.40.148:41194
       keepalive: 1
     puppet-goat:
@@ -128,6 +129,7 @@ prometheus::client::blackbox::http_urls:
   - https://host-kvm.wg0.a-rwx.org
   - https://syl.wg0.a-rwx.org
   - https://maya.wg0.a-rwx.org
+  - https://wyndle.wg0.a-rwx.org
 classes:
   - prometheus::server
   - wireguard

@@ -35,6 +35,8 @@ wireguard::networks:
       address: 10.255.255.201
     client-maya:
       address: 10.255.255.202
+    client-wyndle:
+      address: 10.255.255.203
 wireguard::routers:
   - 10.255.255.0/24
 loki::client::syslog_sources:
