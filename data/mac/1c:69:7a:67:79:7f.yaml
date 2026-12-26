@@ -44,6 +44,10 @@ network::vlans:
     mac: 1c:69:7a:67:79:80
     id: '700'
     parent: eno1
+network::routed_ips:
+  eno1:
+    - 172.16.0.20/32
+    - 172.16.0.21/32
 disks::lvs:
   docker:
     size: 50G
